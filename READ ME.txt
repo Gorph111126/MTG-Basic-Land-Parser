@@ -7,7 +7,5 @@ https://github.com/Gorph111126
 
 ##Info:
 
-Uses the bulk data from the scryfall api
-https://scryfall.com/docs/api/bulk-data
 
 
