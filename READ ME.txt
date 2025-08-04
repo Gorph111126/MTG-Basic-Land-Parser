@@ -1,0 +1,13 @@
+Basic Lands Exporter
+
+If you use this project or any part of it, please credit:
+
+Alex G - Gorph
+https://github.com/Gorph111126
+
+##Info:
+
+Uses the bulk data from the scryfall api
+https://scryfall.com/docs/api/bulk-data
+
+
